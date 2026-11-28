@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "change-aware-testing"
+version = "0.1.0"
+description = "Explainable pytest selection with conservative fallback and replayable evidence"
+requires-python = ">=3.11"
+dependencies = ["pytest>=8,<10", "coverage>=7.10,<8"]
+license = "Apache-2.0"
+
+[project.entry-points.pytest11]
+change_aware = "change_aware.plugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/change_aware"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]

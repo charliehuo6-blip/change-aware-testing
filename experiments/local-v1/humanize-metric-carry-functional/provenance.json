@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "humanize-metric-carry-functional",
+    "order": 9,
+    "repository": "humanize",
+    "url": "https://github.com/python-humanize/humanize",
+    "commit": "e46732ed235019682b7bfc6c44443e247b332e95",
+    "parent": "984526c02448110a8392dde3f5e26096dfd7c729",
+    "workload": "functional",
+    "scope": [
+      "tests/test_number.py",
+      "tests/test_filesize.py",
+      "tests/test_time.py",
+      "tests/test_lists.py"
+    ],
+    "production_files": [
+      "src/humanize/number.py"
+    ],
+    "patch_sha256": "784d5b9819f202892cebff6120071898c69dcdf3a5aacc316cc48d8d2f7b43f7"
+  },
+  "archive_sha256": "5bbbbef9474774043ef53f36831b4c9f19a4b9ea7a4ca80909e935310d5d7691",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

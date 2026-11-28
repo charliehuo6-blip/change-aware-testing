@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the repository when using its implementation or replay records."
+title: "Change-aware testing"
+type: software
+authors:
+  - family-names: Huo
+    given-names: Charlie
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/charliehuo6-blip/change-aware-testing"

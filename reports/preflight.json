@@ -1,0 +1,45 @@
+{
+  "scope": "Environment and recorder compatibility checks on fixed code only, before protocol freeze; excluded from formal timing comparisons.",
+  "attempts": [
+    {
+      "repository": "more-itertools",
+      "case": "numeric-range-full",
+      "process_exit": 0,
+      "selected_tests": 771,
+      "wall_seconds": 28.055842200061306
+    },
+    {
+      "repository": "humanize",
+      "stage": "initial preparation with locale compilation",
+      "outcome": "failed before tests",
+      "failure_classes": [
+        "ValueError",
+        "UnicodeEncodeError"
+      ],
+      "cause": "A historical Language header was not a locale identifier accepted by Babel; printing its warning also failed under the console encoding.",
+      "resolution": "Removed locale compilation from preparation because the declared numeric/time/filesize/list scope does not activate locales. No upstream production code was changed."
+    },
+    {
+      "repository": "humanize",
+      "stage": "functional fixed scope without locale compilation",
+      "process_exit": 0,
+      "selected_tests": 718,
+      "wall_seconds": 2.970355900004506
+    },
+    {
+      "repository": "humanize",
+      "stage": "coverage recorder compatibility",
+      "process_exit": 0,
+      "selected_tests": 718,
+      "wall_seconds": 10.233130499953404
+    },
+    {
+      "repository": "humanize",
+      "stage": "testmon recorder compatibility",
+      "process_exit": 0,
+      "selected_tests": 718,
+      "wall_seconds": 14.12013419996947
+    }
+  ],
+  "regression_outputs_inspected_during_preflight": false
+}

@@ -1,0 +1,7 @@
+{
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cpus": 20,
+  "physical_memory_bytes": 16871448576,
+  "os": "Windows-11-10.0.26200-SP0",
+  "timing_context": "single local workstation, no CPU affinity or fixed power profile"
+}

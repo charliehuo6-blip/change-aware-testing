@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "humanize-fraction-rounding-functional",
+    "order": 10,
+    "repository": "humanize",
+    "url": "https://github.com/python-humanize/humanize",
+    "commit": "08cf2c3026cfd7c553e397e1d91ea069eb2a4978",
+    "parent": "e1a5c7c9efe9f82edc89a2df8c2b599516a87dcb",
+    "workload": "functional",
+    "scope": [
+      "tests/test_number.py",
+      "tests/test_filesize.py",
+      "tests/test_time.py",
+      "tests/test_lists.py"
+    ],
+    "production_files": [
+      "src/humanize/number.py"
+    ],
+    "patch_sha256": "933d5eb2b6d55d08509a0e8f73201c81640cb70b06650233f06829f0c989e60f"
+  },
+  "archive_sha256": "8280e718f7789ea2ea4f5b44e8604dac15f29c2b63466d8629de3b31b00787ad",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

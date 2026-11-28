@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "humanize-far-future-functional",
+    "order": 11,
+    "repository": "humanize",
+    "url": "https://github.com/python-humanize/humanize",
+    "commit": "318888db38ac12e5aaf3144546a11b8ebe60555d",
+    "parent": "d16e6352c9785c5ab86de0133222bd22e89b0db2",
+    "workload": "functional",
+    "scope": [
+      "tests/test_number.py",
+      "tests/test_filesize.py",
+      "tests/test_time.py",
+      "tests/test_lists.py"
+    ],
+    "production_files": [
+      "src/humanize/time.py"
+    ],
+    "patch_sha256": "6323a8c56975ac1d89d54412b9fb22fc817e1998be34accd4fe025bd7b6b1023"
+  },
+  "archive_sha256": "e88fe744044ce72e8ea68f7a0281f392469c41424f5e930851b04904fb14cafe",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

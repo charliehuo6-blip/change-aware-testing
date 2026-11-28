@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "stage": "frozen",
+  "created_utc": "2026-11-28T18:12:05.218006+00:00",
+  "repeats": 3,
+  "strategies": [
+    "full",
+    "filename",
+    "change_aware",
+    "testmon"
+  ],
+  "cases": [
+    {
+      "id": "more-itertools-numeric-range-full",
+      "order": 0,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "c629214760c78c0a2235e896d335cccfb3a64466",
+      "parent": "08dca284ba5446a026afdc34067b658f9da989eb",
+      "workload": "full",
+      "scope": [
+        "tests"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "ab32c29a9684af5d080c4a3c4321e85174c7544d2b70c36fc26e3c4a9491fb9f"
+    },
+    {
+      "id": "more-itertools-numeric-range-serial",
+      "order": 1,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "c629214760c78c0a2235e896d335cccfb3a64466",
+      "parent": "08dca284ba5446a026afdc34067b658f9da989eb",
+      "workload": "serial",
+      "scope": [
+        "tests",
+        "-k",
+        "not CallbackIterTests and not TestSerialize and not TestConcurrentTee"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "ab32c29a9684af5d080c4a3c4321e85174c7544d2b70c36fc26e3c4a9491fb9f"
+    },
+    {
+      "id": "more-itertools-falsey-validator-full",
+      "order": 2,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "67fcf640477c78605580f5ee703a54c73c1e7a8a",
+      "parent": "1ea82a711c69f590054987b5cb194157f8ce8ac4",
+      "workload": "full",
+      "scope": [
+        "tests"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "0875f39f2dbad47c6fd28b48d71d172120ec3be84634819db0518d24b00181dd"
+    },
+    {
+      "id": "more-itertools-falsey-validator-serial",
+      "order": 3,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "67fcf640477c78605580f5ee703a54c73c1e7a8a",
+      "parent": "1ea82a711c69f590054987b5cb194157f8ce8ac4",
+      "workload": "serial",
+      "scope": [
+        "tests",
+        "-k",
+        "not CallbackIterTests and not TestSerialize and not TestConcurrentTee"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "0875f39f2dbad47c6fd28b48d71d172120ec3be84634819db0518d24b00181dd"
+    },
+    {
+      "id": "more-itertools-chunk-size-full",
+      "order": 4,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "parent": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "workload": "full",
+      "scope": [
+        "tests"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "1b402059025bd5ef8eae059a45534a59f20fa703c576360337ec3a0c3d45db41"
+    },
+    {
+      "id": "more-itertools-chunk-size-serial",
+      "order": 5,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "parent": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "workload": "serial",
+      "scope": [
+        "tests",
+        "-k",
+        "not CallbackIterTests and not TestSerialize and not TestConcurrentTee"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "1b402059025bd5ef8eae059a45534a59f20fa703c576360337ec3a0c3d45db41"
+    },
+    {
+      "id": "more-itertools-iterator-error-full",
+      "order": 6,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "7847d4324a581da8d0919734a8e50b2a6573b780",
+      "parent": "bc8be1013ac90fe3c1df8aae646b02605d578818",
+      "workload": "full",
+      "scope": [
+        "tests"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "953fb4dcdacacd7da7024450047b25b352ac97bb16a0ca88fe9539df3fc73949"
+    },
+    {
+      "id": "more-itertools-iterator-error-serial",
+      "order": 7,
+      "repository": "more-itertools",
+      "url": "https://github.com/more-itertools/more-itertools",
+      "commit": "7847d4324a581da8d0919734a8e50b2a6573b780",
+      "parent": "bc8be1013ac90fe3c1df8aae646b02605d578818",
+      "workload": "serial",
+      "scope": [
+        "tests",
+        "-k",
+        "not CallbackIterTests and not TestSerialize and not TestConcurrentTee"
+      ],
+      "production_files": [
+        "more_itertools/more.py"
+      ],
+      "patch_sha256": "953fb4dcdacacd7da7024450047b25b352ac97bb16a0ca88fe9539df3fc73949"
+    },
+    {
+      "id": "humanize-intword-carry-functional",
+      "order": 8,
+      "repository": "humanize",
+      "url": "https://github.com/python-humanize/humanize",
+      "commit": "ca892b368a535a79cc5e2181d052245b94fd6652",
+      "parent": "f971127ce7e7770d3ff5be05cfc484bdf9302e04",
+      "workload": "functional",
+      "scope": [
+        "tests/test_number.py",
+        "tests/test_filesize.py",
+        "tests/test_time.py",
+        "tests/test_lists.py"
+      ],
+      "production_files": [
+        "src/humanize/number.py"
+      ],
+      "patch_sha256": "17011d98a38ee5ffd3ecfc5e94f24ce60cd6896331aa46b16efbfb445cd0a37e"
+    },
+    {
+      "id": "humanize-metric-carry-functional",
+      "order": 9,
+      "repository": "humanize",
+      "url": "https://github.com/python-humanize/humanize",
+      "commit": "e46732ed235019682b7bfc6c44443e247b332e95",
+      "parent": "984526c02448110a8392dde3f5e26096dfd7c729",
+      "workload": "functional",
+      "scope": [
+        "tests/test_number.py",
+        "tests/test_filesize.py",
+        "tests/test_time.py",
+        "tests/test_lists.py"
+      ],
+      "production_files": [
+        "src/humanize/number.py"
+      ],
+      "patch_sha256": "784d5b9819f202892cebff6120071898c69dcdf3a5aacc316cc48d8d2f7b43f7"
+    },
+    {
+      "id": "humanize-fraction-rounding-functional",
+      "order": 10,
+      "repository": "humanize",
+      "url": "https://github.com/python-humanize/humanize",
+      "commit": "08cf2c3026cfd7c553e397e1d91ea069eb2a4978",
+      "parent": "e1a5c7c9efe9f82edc89a2df8c2b599516a87dcb",
+      "workload": "functional",
+      "scope": [
+        "tests/test_number.py",
+        "tests/test_filesize.py",
+        "tests/test_time.py",
+        "tests/test_lists.py"
+      ],
+      "production_files": [
+        "src/humanize/number.py"
+      ],
+      "patch_sha256": "933d5eb2b6d55d08509a0e8f73201c81640cb70b06650233f06829f0c989e60f"
+    },
+    {
+      "id": "humanize-far-future-functional",
+      "order": 11,
+      "repository": "humanize",
+      "url": "https://github.com/python-humanize/humanize",
+      "commit": "318888db38ac12e5aaf3144546a11b8ebe60555d",
+      "parent": "d16e6352c9785c5ab86de0133222bd22e89b0db2",
+      "workload": "functional",
+      "scope": [
+        "tests/test_number.py",
+        "tests/test_filesize.py",
+        "tests/test_time.py",
+        "tests/test_lists.py"
+      ],
+      "production_files": [
+        "src/humanize/time.py"
+      ],
+      "patch_sha256": "6323a8c56975ac1d89d54412b9fb22fc817e1998be34accd4fe025bd7b6b1023"
+    }
+  ],
+  "design": "Fixed commit test scope, revert only listed production files to its parent; no post-revert tests train selection. Three repeats rotate strategy order. Both learned selectors use fixed pre-regression snapshots.",
+  "testmon_mode": "--testmon --testmon-forceselect --testmon-nocollect for measured selection; separate full baseline collection",
+  "timing": "Parent-process wall time including Python startup, pytest collection, selection, execution and report writing; clone/preparation excluded and warmup reported separately.",
+  "limits": [
+    "12 workloads from eight purposively selected repairs, two repositories; not a random sample.",
+    "more-itertools serial is an explicitly filtered subset; full scope retains concurrency.",
+    "humanize functional excludes i18n external-tool tests and performance benchmarks.",
+    "Same laptop, serial executions, no remote CI or paid services.",
+    "Failure detection is evaluated against full test execution; historical reversal is not forward CI prediction.",
+    "A zero-failure reversed patch remains in the results as non-discriminating; setup failures are retained as exclusions."
+  ],
+  "frozen_utc": "2026-11-28T18:16:08.648981+00:00",
+  "sources": {
+    "src/change_aware/__init__.py": "ccc021172f73d7770359c7488b1a302dc1586e6db79b103274a4aaa9b4ae9cf4",
+    "src/change_aware/model.py": "f3442484a45cd90eae1c4e426095122b6bce98ce885147de0ecbfb5f8aa548da",
+    "src/change_aware/plugin.py": "501a342d547b124c694774fdc6e0dc45ddbed4bcbe7b11d8b55808fb22600157",
+    "benchmarks/evidence_plugin.py": "88b1791b2ca921539de72141178fa924ab6fa839b7f86b49fd89b716f1fbe1b6",
+    "benchmarks/freeze.py": "6a4981b1edebfac2366bd88b6d0caee0e8744b34de228e5251a80dc757c2fe5a",
+    "benchmarks/replay.py": "3334f654dc4736db0f3d95ac595a56148a34db7ae41fea3e8b182abd363b4808"
+  },
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "packages": {
+      "babel": "2.19.0",
+      "colorama": "0.4.6",
+      "coverage": "7.17.5",
+      "freezegun": "1.5.5",
+      "hatchling": "1.33.0",
+      "hatch-vcs": "0.5.0",
+      "iniconfig": "2.3.1",
+      "packaging": "26.4",
+      "pathspec": "1.1.1",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "pytest-testmon": "2.4.1",
+      "python-dateutil": "4.0.0",
+      "setuptools": "84.2.1",
+      "setuptools-scm": "10.3.4",
+      "tomlkit": "0.15.3",
+      "trove-classifiers": "2026.9.21.13",
+      "tzdata": "2026.6",
+      "vcs-versioning": "2.6.0"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "documented counterexample outside tracked-input assumptions; not a historical benchmark case",
+  "change": "ignored external.txt changes from ready to broken",
+  "without_context": {
+    "exit": 0,
+    "report": {
+      "schema": 1,
+      "selection": {
+        "mode": "selected",
+        "reason": "no tracked input changes",
+        "changed": [],
+        "selected": [],
+        "deselected": [
+          "test_external.py::test_external"
+        ],
+        "explanations": {}
+      },
+      "collected": 1,
+      "outcomes": [],
+      "baseline_written": false,
+      "exitstatus": 0,
+      "inventory_error": false,
+      "elapsed_seconds": 0.3913879001047462
+    }
+  },
+  "with_changed_context": {
+    "exit": 1,
+    "report": {
+      "schema": 1,
+      "selection": {
+        "mode": "full",
+        "reason": "environment or invocation changed",
+        "changed": [],
+        "selected": [
+          "test_external.py::test_external"
+        ],
+        "deselected": [],
+        "explanations": {}
+      },
+      "collected": 1,
+      "outcomes": [
+        {
+          "nodeid": "test_external.py::test_external",
+          "phase": "setup",
+          "outcome": "passed",
+          "duration": 0.00015829992480576038
+        },
+        {
+          "nodeid": "test_external.py::test_external",
+          "phase": "call",
+          "outcome": "failed",
+          "duration": 0.006926100002601743
+        },
+        {
+          "nodeid": "test_external.py::test_external",
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration": 0.00016700010746717453
+        }
+      ],
+      "baseline_written": false,
+      "exitstatus": 1,
+      "inventory_error": false,
+      "elapsed_seconds": 0.5426403000019491
+    }
+  },
+  "conclusion": "An ignored-input change can be missed without explicit invalidation; the supplied context token forces full scope and reveals the failure."
+}

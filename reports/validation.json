@@ -1,0 +1,27 @@
+{
+  "environment": "local Windows, Python 3.13.2",
+  "scope": "project tests and static checks; separate from historical benchmark",
+  "tests": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "check": "self_tests",
+      "exit": 0,
+      "seconds": 44.824409699998796
+    },
+    {
+      "check": "ruff_lint",
+      "exit": 0,
+      "seconds": 0.15980689995922148
+    },
+    {
+      "check": "ruff_format",
+      "exit": 0,
+      "seconds": 0.07093039993196726
+    }
+  ]
+}

@@ -1,0 +1,2080 @@
+{
+  "cases": [
+    {
+      "case": "more-itertools-numeric-range-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "commit": "c629214760c78c0a2235e896d335cccfb3a64466",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 771,
+      "reference_failures": [
+        "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+        "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 29.465126199880615,
+      "record_seconds": 137.92574570002034,
+      "testmon_record_seconds": 129.81969710020348
+    },
+    {
+      "case": "more-itertools-numeric-range-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "commit": "c629214760c78c0a2235e896d335cccfb3a64466",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 759,
+      "reference_failures": [
+        "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+        "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 28.71930140000768,
+      "record_seconds": 115.05999570013955,
+      "testmon_record_seconds": 122.4160150999669
+    },
+    {
+      "case": "more-itertools-falsey-validator-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "commit": "67fcf640477c78605580f5ee703a54c73c1e7a8a",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 768,
+      "reference_failures": [
+        "tests/test_more.py::BucketTests::test_falsey_validator_is_honoured"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 28.301450800150633,
+      "record_seconds": 144.8995759000536,
+      "testmon_record_seconds": 147.7311656998936
+    },
+    {
+      "case": "more-itertools-falsey-validator-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "commit": "67fcf640477c78605580f5ee703a54c73c1e7a8a",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 756,
+      "reference_failures": [
+        "tests/test_more.py::BucketTests::test_falsey_validator_is_honoured"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 28.08613029983826,
+      "record_seconds": 114.11422210000455,
+      "testmon_record_seconds": 75.0919397000689
+    },
+    {
+      "case": "more-itertools-chunk-size-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "commit": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 767,
+      "reference_failures": [
+        "tests/test_more.py::IchunkedTests::test_negative",
+        "tests/test_more.py::IchunkedTests::test_zero_nonempty"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 29.80571820004843,
+      "record_seconds": 141.60043899994344,
+      "testmon_record_seconds": 153.49057290004566
+    },
+    {
+      "case": "more-itertools-chunk-size-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "commit": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 755,
+      "reference_failures": [
+        "tests/test_more.py::IchunkedTests::test_negative",
+        "tests/test_more.py::IchunkedTests::test_zero_nonempty"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 28.57121600001119,
+      "record_seconds": 129.5256388001144,
+      "testmon_record_seconds": 122.90370019990951
+    },
+    {
+      "case": "more-itertools-iterator-error-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "commit": "7847d4324a581da8d0919734a8e50b2a6573b780",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 742,
+      "reference_failures": [
+        "tests/test_more.py::ValueChainTests::test_type_error_while_iterating"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 30.10150619992055,
+      "record_seconds": 151.0518203000538,
+      "testmon_record_seconds": 140.32227670005523
+    },
+    {
+      "case": "more-itertools-iterator-error-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "commit": "7847d4324a581da8d0919734a8e50b2a6573b780",
+      "upstream_url": "https://github.com/more-itertools/more-itertools",
+      "tests": 730,
+      "reference_failures": [
+        "tests/test_more.py::ValueChainTests::test_type_error_while_iterating"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 25.9668441999238,
+      "record_seconds": 121.3341532999184,
+      "testmon_record_seconds": 124.17546340008266
+    },
+    {
+      "case": "humanize-intword-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "commit": "ca892b368a535a79cc5e2181d052245b94fd6652",
+      "upstream_url": "https://github.com/python-humanize/humanize",
+      "tests": 718,
+      "reference_failures": [
+        "tests/test_number.py::test_intword_rounding_rollover"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 2.990129299927503,
+      "record_seconds": 7.260867000091821,
+      "testmon_record_seconds": 6.702558200107887
+    },
+    {
+      "case": "humanize-metric-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "commit": "e46732ed235019682b7bfc6c44443e247b332e95",
+      "upstream_url": "https://github.com/python-humanize/humanize",
+      "tests": 711,
+      "reference_failures": [
+        "tests/test_number.py::test_metric[[-9999]--10.0 k]",
+        "tests/test_number.py::test_metric[[9.999, '', 2]-10]",
+        "tests/test_number.py::test_metric[[9.99999]-10.0]",
+        "tests/test_number.py::test_metric[[99999]-100 k]",
+        "tests/test_number.py::test_metric[[9999]-10.0 k]"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 2.915836000116542,
+      "record_seconds": 8.08242280012928,
+      "testmon_record_seconds": 7.453204799909145
+    },
+    {
+      "case": "humanize-fraction-rounding-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "commit": "08cf2c3026cfd7c553e397e1d91ea069eb2a4978",
+      "upstream_url": "https://github.com/python-humanize/humanize",
+      "tests": 699,
+      "reference_failures": [
+        "tests/test_number.py::test_fractional[-2.9999999--3]",
+        "tests/test_number.py::test_fractional[0-0]",
+        "tests/test_number.py::test_fractional[0.0-0]",
+        "tests/test_number.py::test_fractional[0.9999999-1]",
+        "tests/test_number.py::test_fractional[2.9999999-3]"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 5.008989300113171,
+      "record_seconds": 12.955034099984914,
+      "testmon_record_seconds": 9.983071400085464
+    },
+    {
+      "case": "humanize-far-future-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "commit": "318888db38ac12e5aaf3144546a11b8ebe60555d",
+      "upstream_url": "https://github.com/python-humanize/humanize",
+      "tests": 726,
+      "reference_failures": [
+        "tests/test_time.py::test_naturaltime[test_input29-7,995 years from now]",
+        "tests/test_time.py::test_naturaltime[test_input30-2,192 years from now]",
+        "tests/test_time.py::test_precisedelta_multiple_units[val13-seconds-2,191 years, 9 months and 10 days]"
+      ],
+      "stable_failure_set": true,
+      "fixed_seconds": 2.8637237998191267,
+      "record_seconds": 8.567131200106815,
+      "testmon_record_seconds": 7.713871699990705
+    }
+  ],
+  "measurements": [
+    {
+      "case": "more-itertools-numeric-range-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "full",
+      "selected_counts": [
+        771,
+        771,
+        771
+      ],
+      "total_tests": 771,
+      "wall_seconds": [
+        36.01019260007888,
+        29.73195320018567,
+        32.05729190004058
+      ],
+      "median_seconds": 32.05729190004058,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "filename",
+      "selected_counts": [
+        626,
+        626,
+        626
+      ],
+      "total_tests": 771,
+      "wall_seconds": [
+        13.887417499907315,
+        11.913115500006825,
+        16.66748270019889
+      ],
+      "median_seconds": 13.887417499907315,
+      "full_over_strategy_ratio": 2.3083695654900946,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "change_aware",
+      "selected_counts": [
+        771,
+        771,
+        771
+      ],
+      "total_tests": 771,
+      "wall_seconds": [
+        33.05017379997298,
+        32.41426540003158,
+        35.011986600002274
+      ],
+      "median_seconds": 33.05017379997298,
+      "full_over_strategy_ratio": 0.9699583455765909,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 108.46061950013973,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "testmon",
+      "selected_counts": [
+        5,
+        5,
+        5
+      ],
+      "total_tests": 771,
+      "wall_seconds": [
+        3.6239910000003874,
+        3.5009063000325114,
+        4.2502950001508
+      ],
+      "median_seconds": 3.6239910000003874,
+      "full_over_strategy_ratio": 8.845853066422393,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 100.35457090032287,
+      "estimated_break_even_repeated_runs": 4
+    },
+    {
+      "case": "more-itertools-numeric-range-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "full",
+      "selected_counts": [
+        759,
+        759,
+        759
+      ],
+      "total_tests": 759,
+      "wall_seconds": [
+        29.594419199973345,
+        28.240067100152373,
+        27.564162499969825
+      ],
+      "median_seconds": 28.240067100152373,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "filename",
+      "selected_counts": [
+        614,
+        614,
+        614
+      ],
+      "total_tests": 759,
+      "wall_seconds": [
+        10.143792599905282,
+        9.686809400096536,
+        9.616568599827588
+      ],
+      "median_seconds": 9.686809400096536,
+      "full_over_strategy_ratio": 2.9153115266076095,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "change_aware",
+      "selected_counts": [
+        759,
+        759,
+        759
+      ],
+      "total_tests": 759,
+      "wall_seconds": [
+        36.338563199853525,
+        32.579217499820516,
+        31.150019300170243
+      ],
+      "median_seconds": 32.579217499820516,
+      "full_over_strategy_ratio": 0.8668123198572204,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 86.34069430013187,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-numeric-range-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "testmon",
+      "selected_counts": [
+        5,
+        5,
+        5
+      ],
+      "total_tests": 759,
+      "wall_seconds": [
+        5.121858600061387,
+        3.5855328000616282,
+        3.7134477000217885
+      ],
+      "median_seconds": 3.7134477000217885,
+      "full_over_strategy_ratio": 7.604810780016284,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 93.69671369995922,
+      "estimated_break_even_repeated_runs": 4
+    },
+    {
+      "case": "more-itertools-falsey-validator-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "full",
+      "selected_counts": [
+        768,
+        768,
+        768
+      ],
+      "total_tests": 768,
+      "wall_seconds": [
+        30.32019739993848,
+        30.501758000114933,
+        29.74090169998817
+      ],
+      "median_seconds": 30.32019739993848,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "filename",
+      "selected_counts": [
+        620,
+        620,
+        620
+      ],
+      "total_tests": 768,
+      "wall_seconds": [
+        10.550514499889687,
+        11.285532200010493,
+        10.849934000056237
+      ],
+      "median_seconds": 10.849934000056237,
+      "full_over_strategy_ratio": 2.7945052384448905,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "change_aware",
+      "selected_counts": [
+        768,
+        768,
+        768
+      ],
+      "total_tests": 768,
+      "wall_seconds": [
+        33.629828499862924,
+        33.41592359985225,
+        32.920233899960294
+      ],
+      "median_seconds": 33.41592359985225,
+      "full_over_strategy_ratio": 0.9073577544351502,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 116.59812509990297,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "testmon",
+      "selected_counts": [
+        10,
+        10,
+        10
+      ],
+      "total_tests": 768,
+      "wall_seconds": [
+        3.033087900141254,
+        2.35623520007357,
+        2.713590200059116
+      ],
+      "median_seconds": 2.713590200059116,
+      "full_over_strategy_ratio": 11.173462153304486,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 119.42971489974298,
+      "estimated_break_even_repeated_runs": 5
+    },
+    {
+      "case": "more-itertools-falsey-validator-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "full",
+      "selected_counts": [
+        756,
+        756,
+        756
+      ],
+      "total_tests": 756,
+      "wall_seconds": [
+        15.204272600123659,
+        25.87803569994867,
+        26.551533499965444
+      ],
+      "median_seconds": 25.87803569994867,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "filename",
+      "selected_counts": [
+        608,
+        608,
+        608
+      ],
+      "total_tests": 756,
+      "wall_seconds": [
+        5.907758800080046,
+        7.590601899893954,
+        7.994601800106466
+      ],
+      "median_seconds": 7.590601899893954,
+      "full_over_strategy_ratio": 3.409220512580195,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "change_aware",
+      "selected_counts": [
+        756,
+        756,
+        756
+      ],
+      "total_tests": 756,
+      "wall_seconds": [
+        27.18616020004265,
+        28.884263700107113,
+        28.176256200065836
+      ],
+      "median_seconds": 28.176256200065836,
+      "full_over_strategy_ratio": 0.9184341424283401,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 86.0280918001663,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-falsey-validator-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "testmon",
+      "selected_counts": [
+        10,
+        10,
+        10
+      ],
+      "total_tests": 756,
+      "wall_seconds": [
+        2.595819199923426,
+        2.608877999940887,
+        2.3688942999579012
+      ],
+      "median_seconds": 2.595819199923426,
+      "full_over_strategy_ratio": 9.969121000689125,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 47.005809400230646,
+      "estimated_break_even_repeated_runs": 3
+    },
+    {
+      "case": "more-itertools-chunk-size-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "full",
+      "selected_counts": [
+        767,
+        767,
+        767
+      ],
+      "total_tests": 767,
+      "wall_seconds": [
+        32.19122919999063,
+        31.453090699855238,
+        32.567188299959525
+      ],
+      "median_seconds": 32.19122919999063,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-chunk-size-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "filename",
+      "selected_counts": [
+        619,
+        619,
+        619
+      ],
+      "total_tests": 767,
+      "wall_seconds": [
+        12.052045000018552,
+        13.381237199995667,
+        14.218234299914911
+      ],
+      "median_seconds": 13.381237199995667,
+      "full_over_strategy_ratio": 2.4056990186229608,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-chunk-size-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "change_aware",
+      "selected_counts": [
+        767,
+        767,
+        767
+      ],
+      "total_tests": 767,
+      "wall_seconds": [
+        38.82518730009906,
+        36.170337500050664,
+        34.475938500138
+      ],
+      "median_seconds": 36.170337500050664,
+      "full_over_strategy_ratio": 0.8899897381368238,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 111.794720799895,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-chunk-size-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "testmon",
+      "selected_counts": [
+        8,
+        8,
+        8
+      ],
+      "total_tests": 767,
+      "wall_seconds": [
+        4.815004700096324,
+        2.6369002999272197,
+        7.08173709991388
+      ],
+      "median_seconds": 4.815004700096324,
+      "full_over_strategy_ratio": 6.685607014951957,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 123.68485469999723,
+      "estimated_break_even_repeated_runs": 5
+    },
+    {
+      "case": "more-itertools-chunk-size-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "full",
+      "selected_counts": [
+        755,
+        755,
+        755
+      ],
+      "total_tests": 755,
+      "wall_seconds": [
+        28.840193700045347,
+        33.37752029998228,
+        33.90393799985759
+      ],
+      "median_seconds": 33.37752029998228,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-chunk-size-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "filename",
+      "selected_counts": [
+        607,
+        607,
+        607
+      ],
+      "total_tests": 755,
+      "wall_seconds": [
+        8.06026259995997,
+        10.852165599819273,
+        11.389309900114313
+      ],
+      "median_seconds": 10.852165599819273,
+      "full_over_strategy_ratio": 3.0756552683400016,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-chunk-size-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "change_aware",
+      "selected_counts": [
+        755,
+        755,
+        755
+      ],
+      "total_tests": 755,
+      "wall_seconds": [
+        32.89863680000417,
+        32.081018700031564,
+        33.73939669993706
+      ],
+      "median_seconds": 32.89863680000417,
+      "full_over_strategy_ratio": 1.0145563326191696,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 100.9544228001032,
+      "estimated_break_even_repeated_runs": 211
+    },
+    {
+      "case": "more-itertools-chunk-size-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "testmon",
+      "selected_counts": [
+        8,
+        8,
+        8
+      ],
+      "total_tests": 755,
+      "wall_seconds": [
+        3.122122999979183,
+        2.8771066998597234,
+        9.185453299898654
+      ],
+      "median_seconds": 3.122122999979183,
+      "full_over_strategy_ratio": 10.690648734916858,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 2,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 94.33248419989832,
+      "estimated_break_even_repeated_runs": 4
+    },
+    {
+      "case": "more-itertools-iterator-error-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "full",
+      "selected_counts": [
+        742,
+        742,
+        742
+      ],
+      "total_tests": 742,
+      "wall_seconds": [
+        28.031663599889725,
+        36.96119579998776,
+        29.142446599900723
+      ],
+      "median_seconds": 29.142446599900723,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "filename",
+      "selected_counts": [
+        597,
+        597,
+        597
+      ],
+      "total_tests": 742,
+      "wall_seconds": [
+        10.550694499863312,
+        10.86206359998323,
+        9.322534200036898
+      ],
+      "median_seconds": 10.550694499863312,
+      "full_over_strategy_ratio": 2.7621353836260045,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "change_aware",
+      "selected_counts": [
+        742,
+        742,
+        742
+      ],
+      "total_tests": 742,
+      "wall_seconds": [
+        30.076958700083196,
+        32.19588589994237,
+        31.89856330002658
+      ],
+      "median_seconds": 31.89856330002658,
+      "full_over_strategy_ratio": 0.9135974659986156,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 120.95031410013326,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-full",
+      "repository": "more-itertools",
+      "workload": "full",
+      "strategy": "testmon",
+      "selected_counts": [
+        7,
+        7,
+        7
+      ],
+      "total_tests": 742,
+      "wall_seconds": [
+        2.317361299879849,
+        3.8124144999310374,
+        3.395754399942234
+      ],
+      "median_seconds": 3.395754399942234,
+      "full_over_strategy_ratio": 8.582024247806753,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 110.22077050013468,
+      "estimated_break_even_repeated_runs": 5
+    },
+    {
+      "case": "more-itertools-iterator-error-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "full",
+      "selected_counts": [
+        730,
+        730,
+        730
+      ],
+      "total_tests": 730,
+      "wall_seconds": [
+        28.696311499923468,
+        24.10540320002474,
+        25.122428900096565
+      ],
+      "median_seconds": 25.122428900096565,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "filename",
+      "selected_counts": [
+        585,
+        585,
+        585
+      ],
+      "total_tests": 730,
+      "wall_seconds": [
+        6.371071600122377,
+        6.075085700023919,
+        6.19846129999496
+      ],
+      "median_seconds": 6.19846129999496,
+      "full_over_strategy_ratio": 4.053010527002401,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "change_aware",
+      "selected_counts": [
+        730,
+        730,
+        730
+      ],
+      "total_tests": 730,
+      "wall_seconds": [
+        27.182664999971166,
+        26.7634737000335,
+        26.29525960003957
+      ],
+      "median_seconds": 26.7634737000335,
+      "full_over_strategy_ratio": 0.938683415376873,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "shared fixture lifetime requires full scope",
+      "selection_mode": "full",
+      "extra_warmup_seconds": 95.3673090999946,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "more-itertools-iterator-error-serial",
+      "repository": "more-itertools",
+      "workload": "serial",
+      "strategy": "testmon",
+      "selected_counts": [
+        7,
+        7,
+        7
+      ],
+      "total_tests": 730,
+      "wall_seconds": [
+        6.349947500042617,
+        2.0733380001038313,
+        2.288349200040102
+      ],
+      "median_seconds": 2.288349200040102,
+      "full_over_strategy_ratio": 10.978407010458154,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 98.20861920015886,
+      "estimated_break_even_repeated_runs": 5
+    },
+    {
+      "case": "humanize-intword-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "full",
+      "selected_counts": [
+        718,
+        718,
+        718
+      ],
+      "total_tests": 718,
+      "wall_seconds": [
+        2.976764799794182,
+        2.9408741001971066,
+        2.8687097001820803
+      ],
+      "median_seconds": 2.9408741001971066,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-intword-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "filename",
+      "selected_counts": [
+        241,
+        241,
+        241
+      ],
+      "total_tests": 718,
+      "wall_seconds": [
+        1.7146695000119507,
+        1.6550930000375956,
+        1.829723299946636
+      ],
+      "median_seconds": 1.7146695000119507,
+      "full_over_strategy_ratio": 1.7151259179548068,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-intword-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "change_aware",
+      "selected_counts": [
+        46,
+        46,
+        46
+      ],
+      "total_tests": 718,
+      "wall_seconds": [
+        2.3682329000439495,
+        2.3241401000414044,
+        2.317191200098023
+      ],
+      "median_seconds": 2.3241401000414044,
+      "full_over_strategy_ratio": 1.2653600788286021,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "changed function bodies and recorded callers",
+      "selection_mode": "selected",
+      "extra_warmup_seconds": 4.270737700164318,
+      "estimated_break_even_repeated_runs": 7
+    },
+    {
+      "case": "humanize-intword-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "testmon",
+      "selected_counts": [
+        46,
+        46,
+        46
+      ],
+      "total_tests": 718,
+      "wall_seconds": [
+        1.9563821000047028,
+        1.9621627999003977,
+        2.072240199893713
+      ],
+      "median_seconds": 1.9621627999003977,
+      "full_over_strategy_ratio": 1.4987920983653291,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 1,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 3.7124289001803845,
+      "estimated_break_even_repeated_runs": 4
+    },
+    {
+      "case": "humanize-metric-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "full",
+      "selected_counts": [
+        711,
+        711,
+        711
+      ],
+      "total_tests": 711,
+      "wall_seconds": [
+        5.6012469998095185,
+        3.854014700045809,
+        3.211446999805048
+      ],
+      "median_seconds": 3.854014700045809,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-metric-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "filename",
+      "selected_counts": [
+        240,
+        240,
+        240
+      ],
+      "total_tests": 711,
+      "wall_seconds": [
+        1.7402606999967247,
+        1.9185444999020547,
+        2.287654799874872
+      ],
+      "median_seconds": 1.9185444999020547,
+      "full_over_strategy_ratio": 2.008822156714407,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-metric-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "change_aware",
+      "selected_counts": [
+        69,
+        69,
+        69
+      ],
+      "total_tests": 711,
+      "wall_seconds": [
+        2.490646000020206,
+        7.314694300061092,
+        3.3351973998360336
+      ],
+      "median_seconds": 3.3351973998360336,
+      "full_over_strategy_ratio": 1.1555581988146435,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "changed function bodies and recorded callers",
+      "selection_mode": "selected",
+      "extra_warmup_seconds": 5.1665868000127375,
+      "estimated_break_even_repeated_runs": 10
+    },
+    {
+      "case": "humanize-metric-carry-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "testmon",
+      "selected_counts": [
+        69,
+        69,
+        69
+      ],
+      "total_tests": 711,
+      "wall_seconds": [
+        2.2152526997961104,
+        2.6864177000243217,
+        2.564423000207171
+      ],
+      "median_seconds": 2.564423000207171,
+      "full_over_strategy_ratio": 1.5028779182429952,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 4.537368799792603,
+      "estimated_break_even_repeated_runs": 4
+    },
+    {
+      "case": "humanize-fraction-rounding-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "full",
+      "selected_counts": [
+        699,
+        699,
+        699
+      ],
+      "total_tests": 699,
+      "wall_seconds": [
+        2.928503700066358,
+        2.930780300172046,
+        3.480819000164047
+      ],
+      "median_seconds": 2.930780300172046,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-fraction-rounding-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "filename",
+      "selected_counts": [
+        232,
+        232,
+        232
+      ],
+      "total_tests": 699,
+      "wall_seconds": [
+        2.2432961999438703,
+        2.080295199993998,
+        1.9253308998886496
+      ],
+      "median_seconds": 2.080295199993998,
+      "full_over_strategy_ratio": 1.4088290451184533,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-fraction-rounding-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "change_aware",
+      "selected_counts": [
+        25,
+        25,
+        25
+      ],
+      "total_tests": 699,
+      "wall_seconds": [
+        2.7434932000469416,
+        2.4379392000846565,
+        2.4412489000242203
+      ],
+      "median_seconds": 2.4412489000242203,
+      "full_over_strategy_ratio": 1.200524985446166,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "changed function bodies and recorded callers",
+      "selection_mode": "selected",
+      "extra_warmup_seconds": 7.946044799871743,
+      "estimated_break_even_repeated_runs": 17
+    },
+    {
+      "case": "humanize-fraction-rounding-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "testmon",
+      "selected_counts": [
+        25,
+        25,
+        25
+      ],
+      "total_tests": 699,
+      "wall_seconds": [
+        2.3143188999965787,
+        1.9604101998265833,
+        2.2266634001862258
+      ],
+      "median_seconds": 2.2266634001862258,
+      "full_over_strategy_ratio": 1.3162206285543345,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 5,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 4.974082099972293,
+      "estimated_break_even_repeated_runs": 8
+    },
+    {
+      "case": "humanize-far-future-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "full",
+      "selected_counts": [
+        726,
+        726,
+        726
+      ],
+      "total_tests": 726,
+      "wall_seconds": [
+        3.5498478999361396,
+        3.194077300140634,
+        3.0434330999851227
+      ],
+      "median_seconds": 3.194077300140634,
+      "full_over_strategy_ratio": 1.0,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 3,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-far-future-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "filename",
+      "selected_counts": [
+        395,
+        395,
+        395
+      ],
+      "total_tests": 726,
+      "wall_seconds": [
+        2.865927599836141,
+        2.8812579000368714,
+        3.9987953000236303
+      ],
+      "median_seconds": 2.8812579000368714,
+      "full_over_strategy_ratio": 1.1085704268610455,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 3,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 0,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-far-future-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "change_aware",
+      "selected_counts": [
+        285,
+        285,
+        285
+      ],
+      "total_tests": 726,
+      "wall_seconds": [
+        4.234201800078154,
+        3.981184500036761,
+        4.082663199864328
+      ],
+      "median_seconds": 4.082663199864328,
+      "full_over_strategy_ratio": 0.7823514073477277,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 3,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": "changed function bodies and recorded callers",
+      "selection_mode": "selected",
+      "extra_warmup_seconds": 5.703407400287688,
+      "estimated_break_even_repeated_runs": null
+    },
+    {
+      "case": "humanize-far-future-functional",
+      "repository": "humanize",
+      "workload": "functional",
+      "strategy": "testmon",
+      "selected_counts": [
+        285,
+        285,
+        285
+      ],
+      "total_tests": 726,
+      "wall_seconds": [
+        3.364044899819419,
+        3.707011800026521,
+        3.3530141001101583
+      ],
+      "median_seconds": 3.364044899819419,
+      "full_over_strategy_ratio": 0.9494752285595509,
+      "missing_failures": [
+        [],
+        [],
+        []
+      ],
+      "additional_failures": [
+        [],
+        [],
+        []
+      ],
+      "reference_failure_count": 3,
+      "detected_reference_failure_each_repeat": [
+        true,
+        true,
+        true
+      ],
+      "fallback_reason": null,
+      "selection_mode": null,
+      "extra_warmup_seconds": 4.850147900171578,
+      "estimated_break_even_repeated_runs": null
+    }
+  ],
+  "exclusions": [],
+  "checks": {
+    "frozen_sources_match": true,
+    "selection_reconstructed": true,
+    "completed_workloads": 12,
+    "measured_runs": 144,
+    "unique_repairs": 8
+  }
+}

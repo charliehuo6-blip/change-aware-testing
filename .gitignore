@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.change-aware/
+.coverage*
+.testmondata*
+dist/
+*.egg-info/
+.venv/
+.env
+.env.*
+*.log
+scratch/
+experiments/reproduction/

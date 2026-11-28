@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": "more-itertools-chunk-size-serial",
+    "order": 5,
+    "repository": "more-itertools",
+    "url": "https://github.com/more-itertools/more-itertools",
+    "commit": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+    "parent": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+    "workload": "serial",
+    "scope": [
+      "tests",
+      "-k",
+      "not CallbackIterTests and not TestSerialize and not TestConcurrentTee"
+    ],
+    "production_files": [
+      "more_itertools/more.py"
+    ],
+    "patch_sha256": "1b402059025bd5ef8eae059a45534a59f20fa703c576360337ec3a0c3d45db41"
+  },
+  "archive_sha256": "eeadc024411a4b0cc7ec54b1bc27556317fd8bd1d930f7f73e53531080004078",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

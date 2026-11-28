@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "more-itertools-falsey-validator-full",
+    "order": 2,
+    "repository": "more-itertools",
+    "url": "https://github.com/more-itertools/more-itertools",
+    "commit": "67fcf640477c78605580f5ee703a54c73c1e7a8a",
+    "parent": "1ea82a711c69f590054987b5cb194157f8ce8ac4",
+    "workload": "full",
+    "scope": [
+      "tests"
+    ],
+    "production_files": [
+      "more_itertools/more.py"
+    ],
+    "patch_sha256": "0875f39f2dbad47c6fd28b48d71d172120ec3be84634819db0518d24b00181dd"
+  },
+  "archive_sha256": "f5d92f9a33fa9f4c300a3c2a164a1b3ba66647656c50fbbc6596f785411e9875",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

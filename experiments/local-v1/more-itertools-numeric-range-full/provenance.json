@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "more-itertools-numeric-range-full",
+    "order": 0,
+    "repository": "more-itertools",
+    "url": "https://github.com/more-itertools/more-itertools",
+    "commit": "c629214760c78c0a2235e896d335cccfb3a64466",
+    "parent": "08dca284ba5446a026afdc34067b658f9da989eb",
+    "workload": "full",
+    "scope": [
+      "tests"
+    ],
+    "production_files": [
+      "more_itertools/more.py"
+    ],
+    "patch_sha256": "ab32c29a9684af5d080c4a3c4321e85174c7544d2b70c36fc26e3c4a9491fb9f"
+  },
+  "archive_sha256": "65688975fe8624c297057548c8f47cad1ee5731d954c8bf3e35bc2efae9aa709",
+  "preparation": "Git archive; humanize generated version metadata; functional scope does not activate locales"
+}

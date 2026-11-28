@@ -1,0 +1,115 @@
+{
+  "wheel_sha256": "eef1c820aa759668d10a13808630f1cff463e5d085c6632a7a0461d52b71d8da",
+  "loaded_from_installed_distribution": true,
+  "automatic_pytest_entrypoint_loaded": true,
+  "baseline": {
+    "exit": 0,
+    "report": {
+      "schema": 1,
+      "selection": {
+        "mode": "record",
+        "reason": "explicit full-scope recording",
+        "selected": [
+          "test_calc.py::test_add",
+          "test_calc.py::test_sub"
+        ],
+        "deselected": [],
+        "changed": [],
+        "explanations": {}
+      },
+      "collected": 2,
+      "outcomes": [
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "setup",
+          "outcome": "passed",
+          "duration": 0.008541399845853448
+        },
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "call",
+          "outcome": "passed",
+          "duration": 0.0005422001704573631
+        },
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration": 0.0006353999488055706
+        },
+        {
+          "nodeid": "test_calc.py::test_sub",
+          "phase": "setup",
+          "outcome": "passed",
+          "duration": 0.0006281000096350908
+        },
+        {
+          "nodeid": "test_calc.py::test_sub",
+          "phase": "call",
+          "outcome": "passed",
+          "duration": 0.0005836000200361013
+        },
+        {
+          "nodeid": "test_calc.py::test_sub",
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration": 0.0004343001637607813
+        }
+      ],
+      "baseline_written": true,
+      "exitstatus": 0,
+      "inventory_error": false,
+      "elapsed_seconds": 2.9608561999630183
+    }
+  },
+  "changed_function": {
+    "exit": 1,
+    "report": {
+      "schema": 1,
+      "selection": {
+        "mode": "selected",
+        "reason": "changed function bodies and recorded callers",
+        "changed": [
+          "calc.py"
+        ],
+        "selected": [
+          "test_calc.py::test_add"
+        ],
+        "deselected": [
+          "test_calc.py::test_sub"
+        ],
+        "explanations": {
+          "test_calc.py::test_add": [
+            "calc.py::add"
+          ]
+        }
+      },
+      "collected": 2,
+      "outcomes": [
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "setup",
+          "outcome": "passed",
+          "duration": 0.00017789984121918678
+        },
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "call",
+          "outcome": "failed",
+          "duration": 0.00036869989708065987
+        },
+        {
+          "nodeid": "test_calc.py::test_add",
+          "phase": "teardown",
+          "outcome": "passed",
+          "duration": 0.00017370004206895828
+        }
+      ],
+      "baseline_written": false,
+      "exitstatus": 1,
+      "inventory_error": false,
+      "elapsed_seconds": 0.5522942000534385
+    }
+  },
+  "scope": "fresh wheel installation, separate from historical benchmark"
+}
